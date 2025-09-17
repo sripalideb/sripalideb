@@ -25,7 +25,7 @@ My journey began with people, communities, and stories. From volunteering in flo
 **what i want to build**
 : Spaces where generalists feel at home. Work that blends social impact with product thinking. Tools that carry the same authenticity I value in art and community.
 
-P.S. Fellow design enthusiasts, community builders, or just interesting humans, let's connect?
+P.S. Fellow generalists, community builders, or just interesting humans, let's connect?
 
 
 
