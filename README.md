@@ -1,26 +1,25 @@
 ## Hello readers, 
 #  I’m Sripali  :) 
+You can call me Sri. 
 
 <img width="80" height="80" alt="image" src="https://github.com/user-attachments/assets/2ebb96c6-5693-4bb6-9a09-d086e015c67b" />
 
 * here's something about me (it's a little long, sooooo, here's something "🍰🧃🍔🍝🍫"for you.
 
-**where i started**
-: I am a generalist exploring the intersection of product, design, and AI.
-My journey began with people, communities, and stories. From volunteering in flood relief to promoting eco-tourism in Northeast India, I have always cared about creating impact that feels real and human.
+You know, I’ve always had a hard time sticking to one box. I like moving between things, products, design, people, and ideas. I get curious about how things work and even more curious about why people care. 
 
-**what shapes me**
-: I am a Kathak dancer who uses performance to bring attention to mental health, child safety, and the environment. Storytelling and advocacy have always been at the center of how I connect with people.
+Initial days: 
+I started out doing community work. Flood relief, eco-tourism, volunteering with UNICEF, the kind of things that remind you how small you are and how much you can still matter. That’s where I learned what real impact feels like.
 
-**where i am now**
-: I am learning product, design, and AI, with a focus on building tools that are simple, human-first, and practical. I see AI not only as technology, but as a partner in problem-solving and creativity.
+What shaped me: 
+Dance has been my longest conversation with the world. I’ve used performance to talk about things we usually avoid, mental health, child safety, and the environment. Dance taught me how to tell a story and receive feedback with an open heart. 
 
-**what i am exploring**
-: -Contributing to social impact projects, both digital and grassroots
--Designing products that people actually find useful
--Turning insights into working prototypes
--Applying AI in ways that make collaboration easier
--Finding intersections between art, technology, and community
+Currently:
+I love talking about AI, product, and design from the lens of a dancer, and I’m endlessly curious about UX, not just as a craft, but as a way to think about life itself. I’m in the middle of building a startup and handling the product experiences. figuring out what actually matters to people, what delights them, and what falls flat.
+
+*Just a fun fact I thought of adding, I'm  60% empath, 40% systems thinker, which means I cry in retrospectives but fix the process after, *Sigh. 
+
+P.S.: If you’re someone who enjoys talking about ideas that don’t have easy answers, or if you build things that make life simpler, I’d love to know you : )
 
 ## design stack  
 
@@ -119,10 +118,6 @@ My journey began with people, communities, and stories. From volunteering in flo
 
 
 
-**what i care about**
-: Spaces where generalists feel at home. Work that blends social impact with product thinking. Tools that carry the same authenticity I value in art and community.
-
-P.S. Fellow generalists, community builders, or just interesting humans, let's connect?
 
 
 
