@@ -6,20 +6,33 @@ You can call me Sri.
 
 * here's something about me (it's a little long, sooooo, here's something "🍰🧃🍔🍝🍫"for you.
 
-You know, I’ve always had a hard time sticking to one box. I like moving between things, products, design, people, and ideas. I get curious about how things work and even more curious about why people care. 
+Hi, I’m Sripali or, Sri
+I build products and user experiences, but I didn’t start in tech. Here's my story. 
 
-Initial days: 
-I started out doing community work. Flood relief, eco-tourism, volunteering with UNICEF, the kind of things that remind you how small you are and how much you can still matter. That’s where I learned what real impact feels like.
+Where I come from
+-Community work across Assam
+-Flood relief, eco tourism, and local education initiatives
+-Awarded the UNICEF Changemaker Award for grassroots impact
 
-What shaped me: 
-Dance has been my longest conversation with the world. I’ve used performance to talk about things we usually avoid, mental health, child safety, and the environment. Dance taught me how to tell a story and receive feedback with an open heart. 
+That phase taught me to sit with discomfort, ask better questions, and design for realities instead of assumptions.
 
-Currently:
-I love talking about AI, product, and design from the lens of a dancer, and I’m endlessly curious about UX, not just as a craft, but as a way to think about life itself. I’m in the middle of building a startup and handling the product experiences. figuring out what actually matters to people, what delights them, and what falls flat.
+What shaped how I think
+-Kathak educator and performer
+-Used dance to speak about mental health, education, and the environment
+-Learned storytelling, feedback, and emotional honesty through performance
 
-*Just a fun fact I thought of adding, I'm  60% empath, 40% systems thinker, which means I cry in retrospectives but fix the process after, *Sigh. 
+Dance taught me timing, silence, and how small shifts change the whole story. It also taught me how to receive feedback without defensiveness, and how to notice what people feel before they say anything.
 
-P.S.: If you’re someone who enjoys talking about ideas that don’t have easy answers, or if you build things that make life simpler, I’d love to know you : )
+What I do now
+-Work on product and user experiences in an AI startup
+-Spend time in UX research, flows, systems
+-Think and talk about AI and design through a human lens
+
+*I overthink tone. I rewrite microcopy too many times. I care deeply about clarity, and I get frustrated when clever design forgets the person using it.
+
+If you enjoy building thoughtful products, connecting ideas across art and tech, or having conversations that don’t rush to easy answers, I’d love to connect.
+
+📧:sripali.deb.official@gmail.com
 
 ## design stack  
 
